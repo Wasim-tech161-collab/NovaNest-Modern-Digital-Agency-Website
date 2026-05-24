@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>NovaNest</title>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="./src/output.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body
+    class="bg-gradient-to-b from-slate-100 to-blue-50 font-[Poppins] scroll-smooth"
+  >
+    <!-- Navbar -->
+    <nav
+      class="fixed top-0 left-0 w-full bg-white/70 backdrop-blur-2xl border-b border-white/20 shadow-lg z-50"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <h1
+          class="text-3xl font-extrabold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent"
+        >
+          NovaNest
+        </h1>
+
+        <!-- Nav Links -->
+        <ul
+          class="hidden md:flex items-center gap-8 text-slate-700 font-medium"
+        >
+          <li>
+            <a
+              href="#home"
+              class="relative hover:text-blue-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#about"
+              class="relative hover:text-blue-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              About
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#services"
+              class="relative hover:text-blue-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              Services
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#projects"
+              class="relative hover:text-blue-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              Projects
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#contact"
+              class="relative hover:text-blue-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <!-- Button -->
+        <button
+          class="hidden md:block px-6 py-3 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-full hover:scale-105 transition duration-300 shadow-lg"
+        >
+          Get Started
+        </button>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden text-2xl text-slate-700 cursor-pointer">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+      id="home"
+      class="min-h-screen overflow-hidden flex items-center justify-center px-6 pt-32 bg-gradient-to-r from-blue-50 via-indigo-100 to-purple-100"
+    >
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
+      >
+        <!-- Left -->
+        <div>
+          <span
+            class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-semibold"
+          >
+            Creative Digital Agency
+          </span>
+
+          <h1
+            class="text-5xl md:text-7xl font-extrabold text-slate-800 leading-tight mt-6"
+          >
+            Build Your
+
+            <span
+              class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent"
+            >
+              Digital Future
+            </span>
+          </h1>
+
+          <p class="text-gray-600 text-lg leading-8 mt-6 max-w-xl">
+            We create modern websites, stunning UI/UX designs, and powerful
+            digital experiences to help brands grow faster online.
+          </p>
+
+          <!-- Buttons -->
+          <div class="flex flex-wrap gap-5 mt-8">
+            <button
+              class="px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-2xl shadow-xl hover:scale-105 hover:shadow-2xl transition-all duration-300"
+            >
+              Get Started
+            </button>
+
+            <button
+              class="px-8 py-4 bg-white text-slate-800 rounded-2xl shadow-lg hover:bg-slate-100 hover:scale-105 transition-all duration-300"
+            >
+              Learn More
+            </button>
+          </div>
+
+          <!-- Stats -->
+          <div class="flex flex-wrap gap-10 mt-12">
+            <div>
+              <h2 class="text-3xl font-bold text-slate-800">250+</h2>
+
+              <p class="text-gray-500">Projects</p>
+            </div>
+
+            <div>
+              <h2 class="text-3xl font-bold text-slate-800">120+</h2>
+
+              <p class="text-gray-500">Clients</p>
+            </div>
+
+            <div>
+              <h2 class="text-3xl font-bold text-slate-800">5+</h2>
+
+              <p class="text-gray-500">Years</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="relative">
+          <!-- Main Card -->
+          <div
+            class="bg-white/70 backdrop-blur-xl rounded-[40px] shadow-2xl p-10 border border-white/40 hover:-translate-y-2 transition duration-500"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+              alt="Workspace"
+              class="rounded-3xl shadow-xl w-full h-[500px] object-cover"
+            />
+          </div>
+
+          <!-- Floating Card -->
+          <div
+            class="absolute -bottom-8 -left-8 bg-white rounded-3xl shadow-2xl p-6"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="w-14 h-14 rounded-2xl bg-gradient-to-r from-blue-500 to-indigo-500 text-white flex items-center justify-center"
+              >
+                <i class="fa-solid fa-chart-line text-2xl"></i>
+              </div>
+
+              <div>
+                <h2 class="font-bold text-slate-800">Growth Strategy</h2>
+
+                <p class="text-gray-500 text-sm">Business Growth Solution</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 px-6 bg-white shadow-sm">
+      <h1 class="text-4xl font-extrabold text-center mb-6 text-slate-800">
+        Who We Are
+      </h1>
+
+      <p class="text-gray-600 text-center max-w-3xl mx-auto leading-8 text-lg">
+        We are a passionate team of designers and developers dedicated to
+        creating beautiful and functional websites. Our goal is to help brands
+        stand out with clean design, smooth performance, and innovative
+        solutions.
+      </p>
+    </section>
+
+    <!-- Services -->
+    <section
+      id="services"
+      class="py-16 px-6 bg-gradient-to-r from-blue-50 to-indigo-100"
+    >
+      <h2 class="text-4xl font-extrabold text-center mb-12 text-slate-800">
+        Our Services
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Card -->
+        <div
+          class="group bg-white/70 backdrop-blur-xl border border-white/50 rounded-[30px] shadow-xl p-8 hover:-translate-y-4 hover:shadow-2xl transition-all duration-500"
+        >
+          <div
+            class="w-16 h-16 bg-gradient-to-r from-blue-500 to-indigo-500 text-white flex items-center justify-center rounded-2xl mb-6 shadow-lg group-hover:scale-110 transition duration-500"
+          >
+            <i class="fa-solid fa-code text-2xl"></i>
+          </div>
+
+          <h2 class="text-2xl font-bold text-slate-800 mb-4">
+            Web Development
+          </h2>
+
+          <p class="text-gray-600 leading-7">
+            Custom responsive websites built for speed, performance, and user
+            experience.
+          </p>
+
+          <button
+            class="mt-6 px-6 py-3 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-xl hover:scale-105 hover:shadow-xl transition-all duration-300"
+          >
+            Learn More
+          </button>
+        </div>
+
+        <!-- Card -->
+        <div
+          class="group bg-white/70 backdrop-blur-xl border border-white/50 rounded-[30px] shadow-xl p-8 hover:-translate-y-4 hover:shadow-2xl transition-all duration-500"
+        >
+          <div
+            class="w-16 h-16 bg-gradient-to-r from-pink-500 to-purple-500 text-white flex items-center justify-center rounded-2xl mb-6 shadow-lg group-hover:scale-110 transition duration-500"
+          >
+            <i class="fa-solid fa-pen-ruler text-2xl"></i>
+          </div>
+
+          <h2 class="text-2xl font-bold text-slate-800 mb-4">UI/UX Design</h2>
+
+          <p class="text-gray-600 leading-7">
+            Modern and attractive interface designs focused on simplicity and
+            usability.
+          </p>
+
+          <button
+            class="mt-6 px-6 py-3 bg-gradient-to-r from-pink-500 to-purple-500 text-white rounded-xl hover:scale-105 hover:shadow-xl transition-all duration-300"
+          >
+            Learn More
+          </button>
+        </div>
+
+        <!-- Card -->
+        <div
+          class="group bg-white/70 backdrop-blur-xl border border-white/50 rounded-[30px] shadow-xl p-8 hover:-translate-y-4 hover:shadow-2xl transition-all duration-500"
+        >
+          <div
+            class="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-500 text-white flex items-center justify-center rounded-2xl mb-6 shadow-lg group-hover:scale-110 transition duration-500"
+          >
+            <i class="fa-solid fa-chart-line text-2xl"></i>
+          </div>
+
+          <h2 class="text-2xl font-bold text-slate-800 mb-4">
+            SEO Optimization
+          </h2>
+
+          <p class="text-gray-600 leading-7">
+            Improve your online visibility and rank higher in search engine
+            results.
+          </p>
+
+          <button
+            class="mt-6 px-6 py-3 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-xl hover:scale-105 hover:shadow-xl transition-all duration-300"
+          >
+            Learn More
+          </button>
+        </div>
+
+        <!-- Card -->
+        <div
+          class="group bg-white/70 backdrop-blur-xl border border-white/50 rounded-[30px] shadow-xl p-8 hover:-translate-y-4 hover:shadow-2xl transition-all duration-500"
+        >
+          <div
+            class="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 text-white flex items-center justify-center rounded-2xl mb-6 shadow-lg group-hover:scale-110 transition duration-500"
+          >
+            <i class="fa-solid fa-bullhorn text-2xl"></i>
+          </div>
+
+          <h2 class="text-2xl font-bold text-slate-800 mb-4">
+            Digital Marketing
+          </h2>
+
+          <p class="text-gray-600 leading-7">
+            Creative marketing strategies to grow your audience and increase
+            engagement.
+          </p>
+
+          <button
+            class="mt-6 px-6 py-3 bg-gradient-to-r from-orange-500 to-red-500 text-white rounded-xl hover:scale-105 hover:shadow-xl transition-all duration-300"
+          >
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 px-6 bg-gradient-to-r from-indigo-50 to-blue-100">
+      <h2 class="text-4xl font-extrabold text-center mb-10 text-slate-800">
+        Why Choose Us?
+      </h2>
+
+      <div class="max-w-3xl mx-auto">
+        <ul class="space-y-5 text-gray-700 text-lg">
+          <li class="bg-white p-4 rounded-xl shadow-md">
+            ✔ Modern and responsive design
+          </li>
+
+          <li class="bg-white p-4 rounded-xl shadow-md">
+            ✔ Fast loading performance
+          </li>
+
+          <li class="bg-white p-4 rounded-xl shadow-md">
+            ✔ SEO-friendly structure
+          </li>
+
+          <li class="bg-white p-4 rounded-xl shadow-md">
+            ✔ Clean and maintainable code
+          </li>
+
+          <li class="bg-white p-4 rounded-xl shadow-md">
+            ✔ Mobile-first development
+          </li>
+
+          <li class="bg-white p-4 rounded-xl shadow-md">
+            ✔ 24/7 support and guidance
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="text-center py-16 px-6 bg-white">
+      <h2 class="text-4xl font-extrabold mb-6 text-slate-800">
+        Our Recent Projects
+      </h2>
+
+      <p class="text-gray-600 max-w-2xl mx-auto leading-8 text-lg">
+        Take a look at some of our latest creative projects designed for
+        startups, businesses, and personal brands.
+      </p>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section
+      class="py-20 px-6 bg-gradient-to-r from-blue-50 via-indigo-100 to-purple-100"
+    >
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
+      >
+        <!-- Left Content -->
+        <div>
+          <span
+            class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-semibold"
+          >
+            Contact Us
+          </span>
+
+          <h2 class="text-5xl font-extrabold text-slate-800 leading-tight mt-6">
+            Let’s Build Something Amazing Together
+          </h2>
+
+          <p class="text-gray-600 text-lg leading-8 mt-6">
+            Have a project idea or need a modern website for your business? Send
+            us a message and our team will contact you shortly.
+          </p>
+
+          <!-- Contact Info -->
+          <div class="mt-10 space-y-5">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-14 h-14 rounded-2xl bg-gradient-to-r from-blue-500 to-indigo-500 text-white flex items-center justify-center shadow-lg"
+              >
+                <i class="fa-solid fa-location-dot text-xl"></i>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-800">Location</h3>
+
+                <p class="text-gray-600">Kathmandu, Nepal</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <div
+                class="w-14 h-14 rounded-2xl bg-gradient-to-r from-pink-500 to-purple-500 text-white flex items-center justify-center shadow-lg"
+              >
+                <i class="fa-solid fa-envelope text-xl"></i>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-800">Email</h3>
+
+                <p class="text-gray-600">info@example.com</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <div
+                class="w-14 h-14 rounded-2xl bg-gradient-to-r from-green-500 to-emerald-500 text-white flex items-center justify-center shadow-lg"
+              >
+                <i class="fa-solid fa-phone text-xl"></i>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-800">Phone</h3>
+
+                <p class="text-gray-600">+977 98XXXXXXXX</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div
+          class="bg-white/70 backdrop-blur-xl border border-white/40 rounded-[35px] shadow-2xl p-10"
+        >
+          <form class="space-y-6">
+            <!-- Name -->
+            <div>
+              <label class="block text-slate-700 font-semibold mb-2">
+                Full Name
+              </label>
+
+              <input
+                type="text"
+                placeholder="Enter your name"
+                class="w-full px-5 py-4 rounded-2xl border border-gray-200 outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+
+            <!-- Email -->
+            <div>
+              <label class="block text-slate-700 font-semibold mb-2">
+                Email Address
+              </label>
+
+              <input
+                type="email"
+                placeholder="Enter your email"
+                class="w-full px-5 py-4 rounded-2xl border border-gray-200 outline-none focus:ring-2 focus:ring-indigo-500"
+              />
+            </div>
+
+            <!-- Subject -->
+            <div>
+              <label class="block text-slate-700 font-semibold mb-2">
+                Subject
+              </label>
+
+              <input
+                type="text"
+                placeholder="Enter subject"
+                class="w-full px-5 py-4 rounded-2xl border border-gray-200 outline-none focus:ring-2 focus:ring-purple-500"
+              />
+            </div>
+
+            <!-- Message -->
+            <div>
+              <label class="block text-slate-700 font-semibold mb-2">
+                Message
+              </label>
+
+              <textarea
+                rows="5"
+                placeholder="Write your message..."
+                class="w-full px-5 py-4 rounded-2xl border border-gray-200 outline-none focus:ring-2 focus:ring-pink-500 resize-none"
+              ></textarea>
+            </div>
+
+            <!-- Button -->
+            <button
+              class="w-full py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-2xl font-semibold shadow-xl hover:scale-[1.02] hover:shadow-2xl transition-all duration-300"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      id="contact"
+      class="bg-gradient-to-r from-slate-950 via-indigo-950 to-slate-900 text-white py-16 mt-12"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10"
+      >
+        <!-- Company -->
+        <div>
+          <h2 class="text-3xl font-bold mb-4">NovaNest</h2>
+
+          <p class="text-gray-400 leading-7">
+            Creating innovative digital experiences with creativity, technology,
+            and passion.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h2 class="text-xl font-semibold mb-5">Quick Links</h2>
+
+          <ul class="space-y-3 text-gray-400">
+            <li>
+              <a href="#" class="hover:text-white transition"> Home </a>
+            </li>
+
+            <li>
+              <a href="#" class="hover:text-white transition"> About </a>
+            </li>
+
+            <li>
+              <a href="#" class="hover:text-white transition"> Services </a>
+            </li>
+
+            <li>
+              <a href="#" class="hover:text-white transition"> Portfolio </a>
+            </li>
+
+            <li>
+              <a href="#" class="hover:text-white transition"> Contact </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h2 class="text-xl font-semibold mb-5">Services</h2>
+
+          <ul class="space-y-3 text-gray-400">
+            <li>
+              <a href="#" class="hover:text-white transition"> Web Design </a>
+            </li>
+
+            <li>
+              <a href="#" class="hover:text-white transition">
+                App Development
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="hover:text-white transition"> SEO Services </a>
+            </li>
+
+            <li>
+              <a href="#" class="hover:text-white transition"> Branding </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h2 class="text-xl font-semibold mb-5">Contact Info</h2>
+
+          <div class="space-y-3 text-gray-400">
+            <p>Kathmandu, Nepal</p>
+
+            <p>info@example.com</p>
+
+            <p>+977 98XXXXXXXX</p>
+          </div>
+
+          <div class="mt-6">
+            <p class="text-gray-400 leading-6">
+              Follow us on social media for updates, tips, and creative
+              inspiration.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div
+        class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-500"
+      >
+        © 2026 NovaNest. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
